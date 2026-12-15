@@ -7,7 +7,7 @@ The dashboard allows users to explore sales data, compare performance, and monit
 
 ## Dashboard Preview
 
-![Sales Performance Dashboard](images/sales-performance-dashboard.png)
+![Sales Performance Dashboard](sales-performance-dashboard.png)
 
 ## Key Features
 
